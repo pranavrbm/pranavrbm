@@ -24,7 +24,7 @@
 
 ## ⚡ Now
 
-- 🏗️ Architecting a **multi-tenant HRMS** (Spring Boot + React) at TheDayHR
+- 🤖 **AI Apprentice at Arrow Electronics** — Building agentic AI systems (LangGraph, LangChain, RAG, multi-agent workflows)
 - 🎓 Open to full-time roles & research collaborations
 
 ---
@@ -42,8 +42,13 @@
 
 ## 💼 Experience
 
-**Software Architect / Full-Stack Lead — UK Software Pvt. Ltd. (TheDayHR)** `Jun 2026 – Present`
-- Architecting a secure, multi-tenant HRMS (Java, Spring Boot) with granular RBAC and JWT auth.
+**AI Apprentice — Arrow Electronics** `Nov 2026 – Present`
+- Building agentic AI systems and LLM-powered applications using LangChain, LangGraph, and modern GenAI frameworks.
+- Designing multi-agent workflows, RAG pipelines, and autonomous agent architectures for enterprise use cases.
+- Working across the full AI/ML lifecycle — prompt engineering, model evaluation, production deployment, and monitoring.
+
+**Freelance Software Architect — UK Software Pvt. Ltd. (TheDayHR)** `Jun 2026 – Sep 2026`
+- Architected a secure, multi-tenant HRMS (Java, Spring Boot) with granular RBAC and JWT auth.
 - Engineered automated CI/CD pipelines (GitHub Actions) deploying to Linux/Nginx via SSH; built DLT-compliant SMS/email engines for OTP delivery.
 
 **Software Engineering Intern (AI & Full-Stack) — Unique Hire** `May 2026 – Jun 2026`
@@ -73,6 +78,7 @@
 
 | Project | What it does | Highlights |
 | :--- | :--- | :--- |
+| **[control-tower](https://github.com/pranavrbm/control-tower)** | Agentic Supply Chain Control Tower — Multi-agent system for proactive disruption detection, root-cause synthesis (RAG), optimal mitigation planning (CP-SAT), HITL approval | LangGraph · OR-Tools CP-SAT · XGBoost · ChromaDB · FastAPI · Streamlit · Langfuse · MLflow · MCP · **+$166 net benefit** on 27K orders |
 | **[water-crisis-platform](https://github.com/AD-15-Final/water-crisis-management-system)** | Urban water intelligence for Bengaluru — ETL, LightGBM ensemble, FastAPI serving, RBAC Next.js dashboard | **90.23% accuracy** · IEEE ICIRCA 2026 · KSCST grant |
 | **[deceptive-review-detection](https://github.com/MLProjectTeam3/Fake_Review_Prediction)** | NLP pipeline flagging AI-generated fake reviews | **92% accuracy** · IEEE first author |
 | **[ai-health-microservices](https://github.com/pranavrbm/Fitness-App)** | Spring Boot microservices with Keycloak OAuth2, RabbitMQ, Gemini health recommendations | Microservices · async messaging |
@@ -96,10 +102,12 @@
 | Domain | Technologies |
 | :--- | :--- |
 | **AI / ML** | PyTorch, TensorFlow, Scikit-learn, HuggingFace, XGBoost, CatBoost, LightGBM, SHAP |
-| **Generative AI** | Llama 3.1, Gemini API, RAG, LangChain, ChromaDB, Ollama, Whisper, Pyannote |
+| **Generative AI** | Llama 3.1, Gemini API, RAG, LangChain, LangGraph, LangSmith, AutoGen, CrewAI, Semantic Kernel, ChromaDB, Pinecone, Weaviate, Qdrant, Ollama, vLLM, Whisper, Pyannote |
+| **Agentic AI** | Multi-Agent Systems, ReAct, Plan-and-Execute, GraphRAG, Structured Outputs, Function Calling, MCP, Langfuse, MLflow |
+| **Optimization** | OR-Tools CP-SAT, Mathematical Programming |
 | **Automation** | Playwright, FFmpeg, LiveKit, Google Business API, SMTP automation, Linux Cron |
 | **Backend & APIs** | FastAPI, Django, Flask, Spring Boot, Node.js, REST, GraphQL, RabbitMQ |
-| **Frontend** | React, Next.js (T3), Astro v6, Tailwind CSS v4, Redux |
+| **Frontend** | React, Next.js (T3), Astro v6, Tailwind CSS v4, Redux, Streamlit |
 | **Data & Databases** | BigQuery, Pandas, NumPy, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Supabase |
 | **DevOps & Cloud** | Docker, GitHub Actions, CI/CD, GCP, AWS, Nginx, Linux VPS, Vercel |
 
