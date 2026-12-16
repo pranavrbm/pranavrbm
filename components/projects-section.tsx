@@ -7,6 +7,15 @@ import { Reveal } from './reveal'
 
 const projects = [
   {
+    name: 'control-tower',
+    desc: 'Production-ready multi-agent control tower for proactive electronic component supply chain disruption detection and mitigation. Pipeline: XGBoost risk scoring with SHAP → Hybrid RAG root-cause synthesis (ChromaDB + BM25 + Cross-Encoder) → OR-Tools CP-SAT optimal mitigation planning → LangGraph 5-agent orchestration (Monitor → Investigator → Planner → HITL → Executor) → FastAPI + Streamlit UI. Features Langfuse v4 tracing, MLflow tracking, MCP server for supplier search/cost estimation, and human-in-the-loop approval gates.',
+    tags: ['LangGraph', 'LangChain', 'OR-Tools', 'XGBoost', 'ChromaDB', 'FastAPI', 'Streamlit', 'Docker', 'Langfuse', 'MLflow', 'MCP', 'Agentic AI', 'RAG', 'CP-SAT'],
+    metric: '+$166 net benefit vs baseline · 27,079 orders evaluated · 5-agent orchestration',
+    ieee: false,
+    code: 'https://github.com/pranavrbm/control-tower',
+    paper: null,
+  },
+  {
     name: 'water-crisis-platform',
     desc: 'Urban water intelligence platform predicting shortage risk across Bengaluru from climate, reservoir, and groundwater data — Python ETL pipelines, LightGBM ensemble models, secure FastAPI serving, and an RBAC-enabled Next.js (T3) dashboard.',
     tags: ['FastAPI', 'Next.js', 'PostgreSQL', 'Prisma', 'LightGBM', 'Docker'],
