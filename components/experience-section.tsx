@@ -3,11 +3,22 @@ import { Reveal } from './reveal'
 
 const roles = [
   {
-    role: 'Software Architect / Full-Stack Lead',
-    company: 'UK Software Pvt. Ltd. (TheDayHR)',
-    period: 'Jun 2026 — Present',
+    role: 'AI Apprentice',
+    company: 'Arrow Electronics',
+    period: 'Nov 2026 — Present',
     points: [
-      'Architecting a secure, multi-tenant HRMS (Java, Spring Boot) isolating corporate client data with granular role-based access control.',
+      'Building agentic AI systems and LLM-powered applications using LangChain, LangGraph, and modern GenAI frameworks.',
+      'Designing multi-agent workflows, RAG pipelines, and autonomous agent architectures for enterprise use cases.',
+      'Working across the full AI/ML lifecycle — from prompt engineering and model evaluation to production deployment and monitoring.',
+      'Implementing structured output pipelines, function calling, and model evaluation frameworks for reliable agent behavior.',
+    ],
+  },
+  {
+    role: 'Freelance Software Architect',
+    company: 'UK Software Pvt. Ltd. (TheDayHR)',
+    period: 'Jun 2026 — Present (Freelance)',
+    points: [
+      'Architected a secure, multi-tenant HRMS (Java, Spring Boot) isolating corporate client data with granular role-based access control.',
       'Engineered fully automated CI/CD pipelines (GitHub Actions) pushing production builds to Linux/Nginx servers via SSH.',
       'Designed a state-driven React frontend orchestrating complex multi-step workflows — client onboarding and subscription management.',
       'Built resilient REST APIs optimized for partial updates and strict data integrity, with JWT authentication and DLT-compliant SMS/email engines for alerts and OTPs.',
@@ -76,8 +87,8 @@ export function ExperienceSection() {
         <div className="self-start md:sticky md:top-28">
           <SectionHeading index="04" title="experience" />
           <p className="text-sm leading-relaxed text-muted-foreground md:mt-[-2rem]">
-            <span className="font-mono text-primary">$ </span>5 internships →
-            full-stack lead. Shipping across HR-tech, agri-tech, food-tech &amp;
+            <span className="font-mono text-primary">$ </span>6 roles → AI apprentice
+            &amp; full-stack lead. Shipping across HR-tech, agri-tech, food-tech &amp;
             health-tech.
           </p>
         </div>
