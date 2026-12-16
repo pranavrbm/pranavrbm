@@ -16,7 +16,7 @@ const roles = [
   {
     role: 'Freelance Software Architect',
     company: 'UK Software Pvt. Ltd. (TheDayHR)',
-    period: 'Jun 2026 — Present (Freelance)',
+    period: 'Jun 2026 — Sep 2026 (Freelance)',
     points: [
       'Architected a secure, multi-tenant HRMS (Java, Spring Boot) isolating corporate client data with granular role-based access control.',
       'Engineered fully automated CI/CD pipelines (GitHub Actions) pushing production builds to Linux/Nginx servers via SSH.',
