@@ -280,6 +280,25 @@ export const logEntries: LogEntry[] = [
     links: [{ label: 'source', href: 'https://github.com/pranavrbm/FurEver' }],
   },
   {
+    id: 'control-tower',
+    section: 'projects',
+    icon: BrainCircuit,
+    stamp: '03:15',
+    title: 'Agentic Supply Chain Control Tower',
+    subtitle: 'Multi-agent system · LangGraph + OR-Tools + RAG',
+    body: 'Production-ready multi-agent control tower for proactive electronic component supply chain disruption detection and mitigation. Pipeline: XGBoost risk scoring with SHAP explainability → Hybrid RAG root-cause synthesis (ChromaDB + BM25 + Cross-Encoder) → OR-Tools CP-SAT mathematically optimal mitigation planning → LangGraph multi-agent orchestration (Monitor → Investigator → Planner → HITL Approval → Executor) → FastAPI + Streamlit operator UI. Features Langfuse v4 tracing, MLflow experiment tracking, MCP server for supplier search/cost estimation, and human-in-the-loop approval gates with full audit trails.',
+    tags: ['LangGraph', 'LangChain', 'OR-Tools', 'XGBoost', 'ChromaDB', 'FastAPI', 'Streamlit', 'Docker', 'Langfuse', 'MLflow', 'MCP', 'Agentic AI', 'RAG', 'CP-SAT'],
+    metrics: [
+      { k: 'Net Benefit', v: '+$166.23 vs baseline' },
+      { k: 'Orders Evaluated', v: '27,079' },
+      { k: 'Optimization', v: 'CP-SAT' },
+      { k: 'Agents', v: '5 (Monitor, Investigator, Planner, HITL, Executor)' },
+    ],
+    links: [
+      { label: 'source', href: 'https://github.com/pranavrbm/control-tower' },
+    ],
+  },
+  {
     id: 'arrow',
     section: 'experience',
     icon: BrainCircuit,
